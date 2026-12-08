@@ -1,35 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Rayan's Portfolio</title>
-        <link rel="stylesheet" href="styles.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    </head>
-    <body>
-        <header>
-            <nav>
-                <div class="logo">Rayan's Portfolio</div>
-                <ul class="nav-links">
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="pages/about.html">About</a></li>
-                    <li><a href="pages/projects.html">Projects</a></li>
-                </ul>
-            </nav>
-        </header>
-        <main>
-            <section class="hero">
-                <h1>Welcome to Rayan's Portfolio</h1>
-                <p class="subtitle">I've coded this website by hand to show you how much I've learned</p>
-                <div class="cta-buttons">
-                    <a href="pages/projects.html" class="btn primary">View My Work</a>
-                    <a href="pages/about.html" class="btn secondary">Learn More About Me</a>
-                </div>
-            </section>
-        </main>
-        <footer>
-            <p>&copy; 2024 Rayan's Portfolio. All rights reserved.</p>
-        </footer>
-    </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rayan's Portfolio</title>
+    <meta name="description" content="Rayan is a self-taught builder shipping real software while working through his GCSEs.">
+    <meta property="og:title" content="Rayan's Portfolio">
+    <meta property="og:description" content="Self-taught builder. Placed 2nd in the UAE Code Battle 2025. Ships real software.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+    <main class="shell">
+        <section class="card">
+            <p class="eyebrow">Portfolio</p>
+            <h1 class="title">Rayan&rsquo;s Portfolio</h1>
+            <p class="bio">
+                Rayan is a self-taught builder who&rsquo;s working through GCSEs while running a lot of
+                projects on the side. He placed 2nd in the UAE Code Battle 2025 and has been shipping
+                software since. His work covers a UK reseller profit and HMRC tracker app called Resold on
+                the App Store, a rebrand of Sookify, a UAE second-hand marketplace, and an automated trading
+                bot that targets institutional demand zones on US stocks. He also has an AI phone-calling
+                system, an astronomy &ldquo;what if&rdquo; YouTube channel starring a character named Kai, a
+                business on Whop, and a home Ubuntu server he manages remotely. He&rsquo;s working on a tool
+                to improve Claude&rsquo;s computer use and wants to pitch it to Anthropic. He likes direct
+                feedback and is more interested in building real things than in theory.
+            </p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
 </html>
